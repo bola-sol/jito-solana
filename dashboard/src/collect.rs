@@ -4612,6 +4612,7 @@ mod tests {
             replayed_millis: None,
             reward: None,
             left_out: None,
+            finality_from_leader_micros: None,
         };
         let mut history = SlotHistory::new(64);
         let mut fill = ReadBack::new(64);
@@ -4741,6 +4742,7 @@ mod tests {
                 replayed_millis: None,
                 reward: None,
                 left_out: None,
+                finality_from_leader_micros: None,
             };
             fill.apply(&entry, 1, false);
         }
